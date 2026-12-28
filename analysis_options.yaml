@@ -3,6 +3,11 @@ analyzer:
     - build/**
     - android/**
     - ios/**
+  errors:
+    # Flutter 3.47+ menandai package:flutter/material.dart deprecated
+    # (pindah ke package:material_ui). Migrasi itu pekerjaan terpisah;
+    # info ini tidak boleh menggagalkan analyze/build.
+    deprecated_member_use: ignore
 
 linter:
   rules:
