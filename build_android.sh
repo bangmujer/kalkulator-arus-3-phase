@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-./setup_platforms.sh --platforms-only
+bash setup_platforms.sh --platforms-only
 python3 tool/generate_icons.py
 flutter pub get
 flutter build apk --release

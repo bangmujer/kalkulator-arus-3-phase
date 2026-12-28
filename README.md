@@ -44,10 +44,10 @@ Netral*   : √(R² + S² + T² − RS − ST − TR)   (*estimasi teoretis)
 Butuh Flutter SDK (stable, Dart ≥ 3.9). Folder `android/` dan `ios/` tidak disimpan di repo — dibuat dari template Flutter yang terpasang supaya selalu cocok dengan versi SDK:
 
 ```bash
-./setup_platforms.sh        # buat shell Android+iOS, atur nama app, analyze + test
+bash setup_platforms.sh        # buat shell Android+iOS, atur nama app, analyze + test
 flutter run -d android      # atau: flutter run -d ios
-./build_android.sh          # APK release
-./build_ios.sh              # IPA unsigned (perlu macOS + Xcode)
+bash build_android.sh          # APK release
+bash build_ios.sh              # IPA unsigned (perlu macOS + Xcode)
 ```
 
 Application ID / Bundle ID: `com.mjr.phasecalc` · Nama tampil: **Kalkulator Arus 3 Phase**
