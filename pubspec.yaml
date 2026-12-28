@@ -1,0 +1,19 @@
+name: phasecalc
+description: Kalkulator arus 3-phase native Flutter untuk Android dan iOS.
+publish_to: "none"
+version: 1.7.0+4
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
