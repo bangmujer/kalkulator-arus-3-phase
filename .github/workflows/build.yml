@@ -35,7 +35,7 @@ jobs:
 
       - name: Generate platform shells + icons
         run: |
-          ./setup_platforms.sh --platforms-only
+          bash setup_platforms.sh --platforms-only
           python3 tool/generate_icons.py
 
       - name: Analyze & test
@@ -74,7 +74,7 @@ jobs:
 
       - name: Generate platform shells + icons
         run: |
-          ./setup_platforms.sh --platforms-only
+          bash setup_platforms.sh --platforms-only
           python3 tool/generate_icons.py
 
       - name: Analyze & test
